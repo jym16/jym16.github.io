@@ -4,7 +4,7 @@ citeproc: false
 filters:
   - ../_filters/english-citations.lua
 title: "研究"
-description: "物理ネットワークとフラクタルネットワークの構造と動力学。"
+description: "物理ネットワークとフラクタル・ネットワークの構造と動力学。"
 bibliography:
   - ../_bibliography/papers.bib
   - ../_bibliography/reference.bib
@@ -26,7 +26,7 @@ toc-depth: 3
     <svg aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M8 3v10m-4-4 4 4 4-4"/></svg>
   </a>
   <a class="research-overview-link" href="#netscale">
-    <span>フラクタルネットワーク</span>
+    <span>フラクタル・ネットワーク</span>
     <svg aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M8 3v10m-4-4 4 4 4-4"/></svg>
   </a>
 </nav>
@@ -70,7 +70,7 @@ toc-depth: 3
 解析的なモデルやランダムネットワーク、実データに基づく物理ネットワークを用い、次数と体積の相関によって、ネットワーク構造のみを考慮した場合と拡散・局在現象がどのように変化するのかを調べています。[@yamamoto2026localization; @yamamoto2026laplacian]
 
 ::: {.research-actions}
-[プレプリント](https://doi.org/10.48550/arXiv.2607.19486){.button-link .button-link--compact}
+[arXiv](https://doi.org/10.48550/arXiv.2607.19486){.button-link .button-link--compact}
 :::
 :::
 
@@ -103,7 +103,7 @@ toc-depth: 3
 
 ::::: {.research-program}
 
-## フラクタルネットワーク {#netscale}
+## フラクタル・ネットワーク {#netscale}
 
 ::: {.research-program__lead}
 有限のフラクタル次元をもつ複雑ネットワークを研究しています。
@@ -123,8 +123,8 @@ toc-depth: 3
 パーコレーションの臨界点における最大連結成分の長距離次数相関から、このクロスオーバーを解析的に導いています。[@mizutaka2026structural]
 
 ::: {.research-actions}
-[バイフラクタル性の論文](https://doi.org/10.1103/PhysRevE.108.024302){.button-link .button-link--compact}
-[クロスオーバーのプレプリント](https://doi.org/10.48550/arXiv.2610.02883){.button-link .button-link--compact}
+[論文](https://doi.org/10.1103/PhysRevE.108.024302){.button-link .button-link--compact}
+[arXiv](https://doi.org/10.48550/arXiv.2610.02883){.button-link .button-link--compact}
 :::
 :::
 

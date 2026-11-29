@@ -71,11 +71,11 @@ How do fractal property and scales impact network structure and function?
 <div class="theme-card__image"><img src="assets/images/research/home-fhn-voltage.svg" alt="Voltage trajectories of coupled FitzHugh–Nagumo oscillators." width="640" height="400" loading="lazy" decoding="async"></div>
 </figure>
 
-### [Network synchronization](research.qmd#netsync)
+### [Network dynamics](research.qmd#physnets-dynamics)
 
-How do synchronization patterns emerge in complex networks?
+How do complex network topology and node properties impact diffusion, synchronization, and collective behavior?
 
-[More details](research.qmd#netsync){.theme-card__link .button-link .button-link--compact}
+[More details](research.qmd#physnets-dynamics){.theme-card__link .button-link .button-link--compact}
 :::
 ::::
 
@@ -102,11 +102,13 @@ I am supervised by Prof. [Márton Pósfai](https://people.ceu.edu/marton_posfai)
 ## News
 
 <ul class="news-list">
+<li><time datetime="2027-01-24">24 January 2027</time>I am attending the <a href="https://netscix2027.github.io/">NetSci-X 2027</a> in Hong Kong.</li>
+<li><time datetime="2026-12-08">December 2026-February 2027</time>I am visiting Ibraki University (Japan) from December 2026 to February 2027.</li>
 <li><time datetime="2026-09-07">7 September 2026</time>Presented structural crossover in critical random networks at the <a href="https://colibri.uni-graz.at/en/complexity-of-life-conference-2026/">Complexity of Life Conference</a>, University of Graz, Austria.</li>
 <li><time datetime="2026-07-16">16 July 2026</time>Co-organized a networking event for Japanese researchers in Austria at the Official Residence of the Japanese Ambassador in Vienna.</li>
 <li><time datetime="2026-06">June–July 2026</time>Visited the <a href="https://barabasi.com/science">Barabási Lab</a> at Northeastern University as an <a href="https://www.accelnet-multinet.org/">AccelNet-MultiNet fellow</a>.</li>
-<li><time datetime="2026-06-02">2 June 2026</time>Co-organized <a href="https://sites.google.com/view/physnet26">Physical Networks IV</a>, a NetSci satellite in Boston.</li>
-<li><time datetime="2026-02-17">17 February 2026</time>Presented a poster on Laplacian eigenmode localization at the <a href="https://www.network-science-seminar.com/activities/2025">Network Science Seminar</a> in Kyoto, Japan.</li>
+<!-- <li><time datetime="2026-06-02">2 June 2026</time>Co-organized <a href="https://sites.google.com/view/physnet26">Physical Networks IV</a>, a NetSci satellite in Boston.</li> -->
+<!-- <li><time datetime="2026-02-17">17 February 2026</time>Presented a poster on Laplacian eigenmode localization at the <a href="https://www.network-science-seminar.com/activities/2025">Network Science Seminar</a> in Kyoto, Japan.</li> -->
 </ul>
 :::
 ::::

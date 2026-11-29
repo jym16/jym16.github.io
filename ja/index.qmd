@@ -1,7 +1,7 @@
 ---
 title: ""
 pagetitle: "山本 潤｜ネットワーク科学"
-description: "山本潤。統計物理学とネットワーク科学を基盤に、物理ネットワークとフラクタルネットワークの構造・動力学を研究しています。"
+description: "山本潤。統計物理学とネットワーク科学を基盤に、物理ネットワークとフラクタル・ネットワークの構造・動力学を研究しています。"
 hide-description: true
 body-classes: home-page japanese-page
 toc: false
@@ -37,7 +37,7 @@ image: /assets/images/prof_pic.jpeg
 ## 研究
 
 ::: {.section-intro}
-物理ネットワークとフラクタルネットワークの構造と動力学を主テーマに、ネットワークの構造や幾何学的な性質が、ネットワーク上の輸送や集団現象に与える影響を調べています。
+物理ネットワークとフラクタル・ネットワークの構造と動力学を主テーマに、ネットワークの構造や幾何学的な性質が、ネットワーク上の輸送や集団現象に与える影響を調べています。
 :::
 
 :::: {.theme-grid}
@@ -58,7 +58,7 @@ image: /assets/images/prof_pic.jpeg
 <div class="theme-card__image"><img src="/assets/images/research/home-scaling-schematic.svg" alt="フラクタル・スケールフリーネットワークのボックス被覆と粗視化を示す図。" width="960" height="455" loading="lazy" decoding="async"></div>
 </figure>
 
-### [フラクタルネットワーク](research.qmd#netscale)
+### [フラクタル・ネットワーク](research.qmd#netscale)
 
 フラクタル性と観測スケールは、ネットワークの構造や機能にどのような影響を与えるか？
 
@@ -70,11 +70,11 @@ image: /assets/images/prof_pic.jpeg
 <div class="theme-card__image"><img src="/assets/images/research/home-fhn-voltage.svg" alt="結合したFitzHugh–Nagumo振動子の電圧の時間変化を示す曲線。" width="640" height="400" loading="lazy" decoding="async"></div>
 </figure>
 
-### [ネットワーク上の同期](research.qmd#netsync)
+### [複雑ネットワーク上の動力学](research.qmd#physnets-dynamics)
 
-複雑ネットワーク上では、どのような同期パターンが現れるか？
+不均一なネットワーク構造とノードの特性は、拡散、同期などのネットワーク上の動力学にどのように影響を与えるか？
 
-[詳細](research.qmd#netsync){.theme-card__link .button-link .button-link--compact}
+[詳細](research.qmd#physnets-dynamics){.theme-card__link .button-link .button-link--compact}
 :::
 ::::
 
@@ -104,11 +104,13 @@ image: /assets/images/prof_pic.jpeg
 ## ニュース
 
 <ul class="news-list">
+<li><time datetime="2027-01-24">2027年1月</time>香港で開催される<a href="https://netscix2027.github.io/">NetSci-X 2027</a>で口頭発表します。</li>
+<li><time datetime="2026-12-08">2026年12月~2027年2月</time>茨城大学に研究滞在します。</li>
 <li><time datetime="2026-09-07">2026年9月7日</time>オーストリアのグラーツ大学で開催された<a href="https://colibri.uni-graz.at/en/complexity-of-life-conference-2026/">Complexity of Life Conference 2026</a>で、臨界ランダムネットワークにおける構造のクロスオーバーについて発表しました。</li>
 <li><time datetime="2026-07-16">2026年7月16日</time>ウィーンの日本大使公邸で、オーストリアで活動する日本人研究者の交流会を共同で企画・運営しました。</li>
 <li><time datetime="2026-06">2026年6〜7月</time><a href="https://www.accelnet-multinet.org/">AccelNet-MultiNet</a>フェローとして、ノースイースタン大学の<a href="https://barabasi.com/science">Barabási研究室</a>を訪問しました。</li>
-<li><time datetime="2026-06-02">2026年6月2日</time>ボストンで開催されたNetSciサテライト研究会<a href="https://sites.google.com/view/physnet26">Physical Networks IV</a>を企画・運営しました。</li>
-<li><time datetime="2026-02-17">2026年2月17日</time><a href="https://www.network-science-seminar.com/activities/2025">Network Science Seminar</a>（@同志社大）で、物理ネットワーク上のラプラシアン固有モードの局在についてポスター発表しました。</li>
+<!-- <li><time datetime="2026-06-02">2026年6月2日</time>ボストンで開催されたNetSciサテライト研究会<a href="https://sites.google.com/view/physnet26">Physical Networks IV</a>を企画・運営しました。</li> -->
+<!-- <li><time datetime="2026-02-17">2026年2月17日</time><a href="https://www.network-science-seminar.com/activities/2025">Network Science Seminar</a>（@同志社大）で、物理ネットワーク上のラプラシアン固有モードの局在についてポスター発表しました。</li> -->
 </ul>
 
 :::
